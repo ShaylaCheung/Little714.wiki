@@ -1,7 +1,7 @@
-## Babyfun
+# Babyfun
 
 
-### Team
+## Team
 
 
 * 张晓霞  524626164@qq.com  Scrum master & Team member
@@ -10,7 +10,7 @@
 * 葛彦宏  2698002730@qq.com  Team member
 
 
-### Short description of the app
+## Short description of the app
 
 
 * Our Babyfun aim to teach babies **aged from 3 to 5** the fundamental knowledge which will be necessary and useful for them, such as **figures, animals and letters**. We concentrate on helping babies to form a good impression of things in the world. 
@@ -18,15 +18,15 @@
 * This is called the problem solving process. Last but not least, this APP add a function that can record, save and play the recording from babies’ parents. It helps to establish a close and intimate connection between parents and their lovely babies. 
 
 
-### Idea Proposal
+## Idea Proposal
 [Idea Proposal](https://github.com/ShaylaCheung/Little714/blob/master/Baby_documents/ideaproposal_0925.doc)
 
 
-### Product Backlog
+## Product Backlog
 [Product Backlog](https://github.com/ShaylaCheung/Little714/blob/master/Baby_documents/ProductBacklog_0925.xlsx)
 
 
-### Architecture & Design
+## Architecture & Design
 Our APP was designed by all the members.
 
 During developing, we will change the origin design artifacts according to the actual situation.
@@ -34,7 +34,7 @@ During developing, we will change the origin design artifacts according to the a
 [Click to Architecture & Design](https://github.com/ShaylaCheung/Little714/wiki/Architecture-&-Design)
 
 
-### Content
+## Content
 
 Our content keeps to be updated.
 
@@ -43,14 +43,14 @@ Our content keeps to be updated.
 It includes codes of BabyFun, product design artifacts, relevant documents and some necessary configuration files.
 
 
-### Scrums-未完成
+## Scrums-未完成
 
 * [Sprint 1]()
 * [Sprint 2]()
 * [Sprint 3]()
 * 按逆时间顺序，提交人和提交时间
 
-### Demo & Retrospectives-未完成
+## Demo & Retrospectives-未完成
 
 * 按逆时间顺序
 * Demo & Retrospectives 3
@@ -58,7 +58,7 @@ It includes codes of BabyFun, product design artifacts, relevant documents and s
 * 1
 
 
-### Testing-未完成
+## Testing-未完成
 
 * Link to bug reports organized by sprint
   * Sprint 1
@@ -67,19 +67,19 @@ It includes codes of BabyFun, product design artifacts, relevant documents and s
 * Reports on testing
 
 
-### Process description
+## Process description
 
 * During this project process, all of us four try the design an app which is better and more suitable for babies. But we don't have solid foundation of android, we can only achieve 80 percent of our origin thoughts. The other 20 percent need more knowledge and time to study. 
 * The semester is limited, we could have making an wonderful app but we lost in the medium term. Thus, we changed some function, made them easier.
 * However, we learned so much from this project, and we are going to keep studying all the time, to enrich our knowledge accumulation.
 
 
-### Communications
+## Communications
 
 Our team has four members. In order to keep real-time interaction, we used Wechat, QQ and Email to communicated with others. No matter who found something should be discussed, she would send messages or even called the other people to let them know the latest progress.
 
 
-### Calendar
+## Calendar
 
 * 2015/10/29
   * Accomplished the third Sprint.
@@ -103,7 +103,7 @@ Our team has four members. In order to keep real-time interaction, we used Wecha
   * Finished the design artifacts.
 
 
-### Tools
+## Tools
 * Project Management tools
   * Excel
   * Word
