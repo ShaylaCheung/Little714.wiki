@@ -49,11 +49,11 @@ It includes codes of BabyFun, product design artifacts, relevant documents and s
 * [Sprint 2](https://github.com/ShaylaCheung/Little714/wiki/Sprint_2-Planning)
 * [Sprint 3](https://github.com/ShaylaCheung/Little714/wiki/Sprint_3-Planning)
 
-## Demo & Retrospectives-未完成
+## Demo & Retrospectives
 
-* Demo & Retrospectives 3
-* 2
-* 1
+* [Demo & Retrospectives 3](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives--3)
+* [Demo & Retrospectives 2](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives--2)
+* [Demo & Retrospectives 1](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives--1)
 
 
 ## Testing-未完成
