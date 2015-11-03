@@ -33,6 +33,10 @@ During developing, we will change the origin design artifacts according to the a
 
 [Click to Architecture & Design](https://github.com/ShaylaCheung/Little714/wiki/Architecture-&-Design)
 
+Due to new change in our APP, we modify some of user interfaces to implement more functions.
+So we draw the latest design as follows.
+[Click to Architecture & Design 2.0](https://github.com/ShaylaCheung/Little714/wiki/Architecture-&-Design-2.0)
+
 
 ## Content
 
