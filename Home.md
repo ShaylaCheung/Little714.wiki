@@ -45,14 +45,12 @@ It includes codes of BabyFun, product design artifacts, relevant documents and s
 
 ## Scrums-未完成
 
-* [Sprint 1]()
-* [Sprint 2]()
-* [Sprint 3]()
-* 按逆时间顺序，提交人和提交时间
+* [Sprint 1](https://github.com/ShaylaCheung/Little714/wiki/Sprint_1-Planning)
+* [Sprint 2](https://github.com/ShaylaCheung/Little714/wiki/Sprint_2-Planning)
+* [Sprint 3](https://github.com/ShaylaCheung/Little714/wiki/Sprint_3-Planning)
 
 ## Demo & Retrospectives-未完成
 
-* 按逆时间顺序
 * Demo & Retrospectives 3
 * 2
 * 1
