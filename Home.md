@@ -57,8 +57,8 @@ It includes codes of BabyFun, product design artifacts, relevant documents and s
 ## Demo & Retrospectives
 
 * [Demo & Retrospectives 3](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives--3)
-* [Demo & Retrospectives 2](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives--2)
-* [Demo & Retrospectives 1](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives--1)
+* [Demo & Retrospectives 2](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives-2)
+* [Demo & Retrospectives 1](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives-1)
 
 
 ## Testing-未完成
