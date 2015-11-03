@@ -1,4 +1,0 @@
-## What we done
-
-* We had added many images, buttons, texts and so on at the user interface.
-* And we implemented some of functions. Let's see!
