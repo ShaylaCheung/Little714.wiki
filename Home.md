@@ -43,7 +43,7 @@ Our content keeps to be updated.
 It includes codes of BabyFun, product design artifacts, relevant documents and some necessary configuration files.
 
 
-## Scrums-未完成
+## Scrums
 
 * [Sprint 1](https://github.com/ShaylaCheung/Little714/wiki/Sprint_1-Planning)
 * [Sprint 2](https://github.com/ShaylaCheung/Little714/wiki/Sprint_2-Planning)
