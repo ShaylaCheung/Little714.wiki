@@ -20,6 +20,8 @@ Here are the US we will implement this sprint.
 * #US13 - 作为一个用户，在摇篮曲之妈妈的摇篮曲界面，可以选择摇篮曲列表中的任意一首录音音频，点击其文件名，进入播放页面，开始播放选中的摇篮曲，可以对歌曲的播放进行暂停和开始操作.
 * #US14 - 作为一个用户，在摇篮曲之播放列表界面，可以选择摇篮曲列表中的任意一首录音音频，点击其文件名，进入播放页面，开始播放选中的摇篮曲，可以对歌曲的播放进行暂停和开始操作.
 * #US15 - 作为一个用户，在摇篮曲之播放列表界面，可以对列表中的歌曲进行删除.
+* #US16 - 作为一个已注册并且已登录的用户，当需要对自己的个人信息进行修改，可以进入设置页面，输入新的昵称或新的手机号.
+* #US17 - 作为一个用户，在摇篮曲界面的妈妈摇篮曲图片上可以直接点击录音按钮一键进入录音界面开始录制摇篮曲.
 
 ## Label
 
@@ -40,7 +42,7 @@ Here are the US we will implement this sprint.
     * #T6 - 实现点击头像任意一处可以切换到注册/登录页面。
     * #T7 - 实现注册/登录页面可以自由滑动切换。
     * #T8 - 设计注册界面布局。
-    * #T9 - 实现文本数据输入后点击注册可以进行输入的格式检查。
+    * #T9 - 实现文本数据输入后点击注册可以进行输入的格式检查，并检查是昵称和手机号码否与数据库中的已有数据重复，重复则拒绝注册，给出提示。
     * #T10 - 实现点击注册按钮可以把新注册用户输入的无误的信息保存到数据库。
 * #US6
     * #T11 - 设计登录界面布局。
@@ -79,6 +81,11 @@ Here are the US we will implement this sprint.
 * #US15 - 作为一个用户，在摇篮曲之播放列表界面，可以对列表中的歌曲进行删除.
     * #T36 - 读取数据库中该登录用户对应的播放列表，以歌名列表形式显示在界面上。
     * #T37 - 实现每一首歌曲的删除操作，在删除列表上歌名的同时删除该用户在数据库中的播放列表对应行的数据。
+* #US16
+    * #T38 - 实现输入的新信息检查功能，保证新输入的昵称和手机号与系统中已有的不重复。
+    * #T39 - 检查无重复后，用户点击提交，可以将新的数据传输到数据库中。
+* #US17
+    * #T40 - 实现浮动按钮的监听。
 
 
 
@@ -136,7 +143,7 @@ Here are the US we will implement this sprint.
     * Developer: 张晓霞
     * Time: 1 Hour (Implementation)
 * #T18
-    * Developer: 张晓霞
+    * Developer: 吴学凤
     * Time: 1 Hour (Implementation)
 * #T19
     * Developer: 吴学凤
@@ -166,7 +173,7 @@ Here are the US we will implement this sprint.
     * Developer: 张晓霞
     * Time: 4 Hours (Implementation)
 * #T28
-    * Developer: 张晓霞
+    * Developer: 葛彦宏
     * Time: 1.5 Hours (Implementation)
 * #T29
     * Developer: 吴学凤
@@ -195,3 +202,12 @@ Here are the US we will implement this sprint.
 * #T37
     * Developer: 陈毓
     * Time: 1 Hour (Implementation)
+* #T38
+    * Developer: 张晓霞
+    * Time: 3 Hour (Implementation)
+* #T39
+    * Developer: 陈毓
+    * Time: 4 Hour (Implementation)
+* #T40
+    * Developer: 陈毓
+    * Time: 2 Hour (Implementation)
