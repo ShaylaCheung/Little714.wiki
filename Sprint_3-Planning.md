@@ -49,11 +49,36 @@ Here are the US we will implement this sprint.
     * #T14 - 实现登录信息输入正确后，登录状态为已登录，用户头像点亮。
     * #T15 - 实现登录信息输入错误后，系统发出提醒，不能登入。  
 * #US7
-    * #T18 - 
-    * #T19 - 
-    * #T20 - 
-    * #T21 - 
-    * #T22 - 
+    * #T16 - 实现录音结束后弹出提醒是否保存文件。
+    * #T17 - 用户选择是则实现录音得到的音频文件进行重命名。
+    * #T18 - 用户选择否则实现缓存的音频文件自动删除。
+* #US8
+    * #T19 - 实现发现摇篮曲页面每首歌曲的添加按钮功能。
+    * #T20 - 判断当前进行操作的用户是否已注册并且已登录。
+    * #T21 - 实现将用户选中要添加的歌曲相关信息传输到数据库里该用户的播放列表中。
+* #US9
+    * #T22 - 判断当前进行添加操作的用户是否已登录。
+    * #T23 - 对于未登录的用户，在选择添加功能的时候拒绝添加，提示添加失败。
+* #US10
+    * #T24 - 读取服务器上所有歌曲信息，以歌名列表形式显示在界面上。
+    * #T25 - 实现每一首歌曲的监听。
+    * #T26 - 在播放页面，实现开始播放和暂停播放功能。
+* #US11
+    * #T27 - 实现不同歌曲的播放切换。即当前正在播放一首歌曲，当另外选择其他歌曲时，正在播放的停止播放，开始播放新选择的歌曲。
+* #US12
+    * #T28 - 读取本地已录制的摇篮曲音频，以歌名列表形式显示在界面上。
+    * #T29 - 实现每一首歌曲的删除操作，在删除列表上歌名的同时删除本地文件。
+* #US13
+    * #T30 - 读取本地已录制的摇篮曲音频，以歌名列表形式显示在界面上。
+    * #T31 - 实现每一首歌曲的监听。
+    * #T32 - 在播放页面，实现开始播放和暂停播放功能。
+* #US14
+    * #T33 - 读取数据库中该登录用户对应的播放列表，以歌名列表形式显示在界面上。
+    * #T34 - 实现每一首歌曲的监听。
+    * #T35 - 在播放页面，实现开始播放和暂停播放功能。
+* #US15 - 作为一个用户，在摇篮曲之播放列表界面，可以对列表中的歌曲进行删除.
+    * #T36 - 读取数据库中该登录用户对应的播放列表，以歌名列表形式显示在界面上。
+    * #T37 - 实现每一首歌曲的删除操作，在删除列表上歌名的同时删除该用户在数据库中的播放列表对应行的数据。
 
 
 
@@ -76,7 +101,7 @@ Here are the US we will implement this sprint.
     * Time: 2 Hours (Research + Design)
 * #T6
     * Developer: 张晓霞
-    * Time: 0.5 Hours (Implementation)
+    * Time: 0.5 Hour (Implementation)
 * #T7
     * Developer: 张晓霞
     * Time: 3 Hours (Research + Implementation)
@@ -103,19 +128,70 @@ Here are the US we will implement this sprint.
     * Time: 2 Hours (Research + Design)
 * #T15
     * Developer: 吴学凤
-    * Time: 1 Hours (Implementation)
+    * Time: 1 Hour (Implementation)
 * #T16
-    * Developer: ？
-    * Time: 1 Hours (Implementation)
+    * Developer: 陈毓
+    * Time: 2 Hours (Implementation)
 * #T17
-    * Developer: 
-    * Time: 1 Hours (Implementation)
+    * Developer: 张晓霞
+    * Time: 1 Hour (Implementation)
 * #T18
-    * Developer: 
-    * Time: 1 Hours (Implementation)
+    * Developer: 张晓霞
+    * Time: 1 Hour (Implementation)
 * #T19
-    * Developer: 
-    * Time: 1 Hours (Implementation)
+    * Developer: 吴学凤
+    * Time: 3 Hours (Implementation)
 * #T20
-    * Developer: 
-    * Time: 1 Hours (Implementation)
+    * Developer: 张晓霞
+    * Time: 2 Hours (Implementation)
+* #T21
+    * Developer: 陈毓
+    * Time: 5 Hours (Implementation)
+* #T22
+    * Developer: 张晓霞
+    * Time: 2 Hours (Implementation)
+* #T23
+    * Developer: 陈毓
+    * Time: 2 Hours (Implementation)
+* #T24
+    * Developer: 陈毓
+    * Time: 1 day (Implementation)
+* #T25
+    * Developer: 吴学凤
+    * Time: 5 Hours (Implementation)
+* #T26
+    * Developer: 张晓霞
+    * Time: 5 Hours (Implementation)
+* #T27
+    * Developer: 张晓霞
+    * Time: 4 Hours (Implementation)
+* #T28
+    * Developer: 张晓霞
+    * Time: 1.5 Hours (Implementation)
+* #T29
+    * Developer: 吴学凤
+    * Time: 1 Hour (Implementation)
+* #T30
+    * Developer: 张晓霞
+    * Time: 1.5 Hours (Implementation)
+* #T31
+    * Developer: 陈毓
+    * Time: 5 Hours (Implementation)
+* #T32
+    * Developer: 张晓霞
+    * Time: 5 Hours (Implementation)
+* #T33
+    * Developer: 陈毓
+    * Time: 5 Hours (Implementation)
+* #T34
+    * Developer: 吴学凤
+    * Time: 5 Hours (Implementation)
+* #T35
+    * Developer: 张晓霞
+    * Time: 5 Hours (Implementation)
+* #T36
+    * Developer: 陈毓
+    * Time: 1.5 Hours (Implementation)
+* #T37
+    * Developer: 陈毓
+    * Time: 1 Hour (Implementation)
