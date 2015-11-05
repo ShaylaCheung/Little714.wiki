@@ -116,6 +116,8 @@ Our team has four members. In order to keep real-time interaction, we used Wecha
 * Technical tools
   * Android Studio
   * Prezi
+  * MS SQL Server
+  * MyEclipse
 
 * Communications tools
   * Wechat
