@@ -5,7 +5,7 @@
 
 
 ### Logout
-![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/logout_memu.jpg)
+![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/logout_menu.jpg)
 ![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/logout_playlist.jpg)
 ![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/logout_playlist_null.jpg)
 
@@ -13,9 +13,12 @@
 
 
 ### Login
+![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/have_login.jpg)
 ![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/login_menu.jpg)
 ![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/play_list.jpg)
 ![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/playlist_delete.jpg)
+![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/playlist_delete_b.jpg)
+![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/settings.jpg)
 ![](https://github.com/ShaylaCheung/Little714/blob/master/Baby_demo/logout_is.jpg)
 
 ***
