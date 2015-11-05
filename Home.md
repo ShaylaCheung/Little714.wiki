@@ -1,8 +1,6 @@
 # Babyfun
 
 
-![prezi](http://prezi.com/lxite7cueysz/?utm_campaign=share&utm_medium=copy)
-
 
 ## Team
 
