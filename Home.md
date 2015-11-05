@@ -61,13 +61,14 @@ It includes codes of BabyFun, product design artifacts, relevant documents and s
 * [Demo & Retrospectives 1](https://github.com/ShaylaCheung/Little714/wiki/Demo-&-Retrospectives-1)
 
 
-## Testing-未完成
+## Testing
 
-* Link to bug reports organized by sprint
   * Sprint 1
+        * [Click to the 1st test](https://github.com/ShaylaCheung/Little714/blob/master/document_submit/Test%20of%20the%20First%20Sprint%20Planning.docx)
   * Sprint 2
+        * [Click to the 2nd test](https://github.com/ShaylaCheung/Little714/blob/master/document_submit/Test%20of%20the%20Second%20Sprint%20Planning.docx)
   * Sprint 2
-* Reports on testing
+        * [Click to the 3rd test](https://github.com/ShaylaCheung/Little714/blob/master/document_submit/Test%20of%20the%20Third%20Sprint%20Planning.docx)
 
 
 ## Process description
