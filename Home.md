@@ -24,7 +24,7 @@
 
 
 ## Product Backlog
-[Product Backlog](https://github.com/ShaylaCheung/Little714/blob/master/Baby_documents/ProductBacklog_0925.xlsx)
+[Product Backlog](https://github.com/ShaylaCheung/Little714/wiki/Product-Backlog)
 
 
 ## Architecture & Design
