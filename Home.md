@@ -20,7 +20,7 @@
 
 
 ## Idea Proposal
-[Idea Proposal](https://github.com/ShaylaCheung/Little714/blob/master/Baby_documents/ideaproposal_0925.doc)
+[Idea Proposal](https://github.com/ShaylaCheung/Little714/wiki/Idea-Proposal)
 
 
 ## Product Backlog
